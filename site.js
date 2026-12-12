@@ -163,16 +163,28 @@ const PROJECTS = [
     status: "ongoing",
     desc: "Primary hardware designer for our school's FTC team for 3 years, leading our hardware team and assisting in software. ",
     image: "/figures/ftc.png",
-    links: []
+    links: [
+      {label: "GitHub Repository", url: "https://github.com/The-Knights-of-Ni"}
+    ]
   },
   {
     name: "Convolution Neural Network Matrix Accelerator",
     status: "complete",
-    desc: "For our BWSI Capstone project, we created a matrix multiplier and integrated that into a CNN accelerator by programming memory re-addressers and parallel MAC processes. Went through the full RTL to GDSII flow, expected tapeout Sept. 2026",
+    desc: "For our BWSI Capstone project, we created a matrix multiplier and integrated that into a CNN accelerator by programming memory re-addressers and parallel MAC processes. Went through the full RTL to GDSII flow, tapeout Nov. 2026. Bringup Q2 2027.",
     image: "/figures/cnn.png",
     links:[
       {label: "SystemVerilog source file", url: "https://drive.google.com/file/d/1ExY5TptdJf2CDCwyN8SYbIh9Rj9XhtzK/view?usp=sharing"},
-      {label: "Matrix Multiplier how-to", url: "https://bwsiasics.notion.site/"}
+      {label: "Matrix Multiplier how-to", url: "https://bwsiasics.notion.site/"},
+      {label: "Shuttle", url: "https://tinytapeout.com/chips/ttsky26e/tt_um_im2col_tm"}
+    ]
+  },
+  {
+    name: "FPGA Quantum Computer Simulator",
+    status: "ongoing",
+    desc: "Created a matrix-multiplier based quantum state simulator on the Nandland GO Board. Paper in progress. Hope to scale with more multiplier units to study benefits of parallel computing on this platform.",
+    image: "/figures/internet_qc.jpeg",
+    links: [
+      {label: "GitHub Repository", url:"https://github.com/NatTheBag/fpga-quantum-simulator"}
     ]
   },
   {
@@ -606,9 +618,14 @@ const BOOKS = [
   // },
 
   {
+    title: "The Portrait of the Artist as a Young Man",
+    author: "James Joyce",
+    thought: "Currently reading..."
+  },
+  {
     title: "Amerika",
     author: "Franz Kafka",
-    thought: "Currently reading..."
+    thought: "Not really sure what this book is about"
   },
   {
     title: "The Scarlet Letter",

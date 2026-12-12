@@ -408,6 +408,53 @@
     }
 
     /* ═══════════════════════════════════════
+       PLAYING — game profiles, as an Explorer icon list
+    ═══════════════════════════════════════ */
+    .games-block { margin: 26px 0 0; }
+
+    .game-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 2px;
+      padding: 4px;
+    }
+
+    .game-tile {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 9px 10px;
+      text-decoration: none;
+      border: 1px dotted transparent;
+    }
+    .game-tile:hover { background: var(--xp-sel-soft); }
+    .game-tile:hover .game-name { text-decoration: underline; }
+
+    .game-icon {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .game-text { min-width: 0; }
+
+    .game-name {
+      display: block;
+      font-size: 12px;
+      font-weight: bold;
+      color: #0d3b7a;
+      line-height: 1.3;
+    }
+
+    .game-handle {
+      display: block;
+      font-size: 11px;
+      color: var(--xp-dim);
+      margin-top: 1px;
+    }
+
+    /* ═══════════════════════════════════════
        LISTENING — Spotify in a Media Player window
     ═══════════════════════════════════════ */
     .listening-block { margin: 26px 0 0; }
